@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan make:model:*)",
+      "Bash(vendor/bin/pint:*)",
+      "mcp__figma-desktop__get_design_context",
+      "Bash(php artisan make:test:*)",
+      "mcp__figma-desktop__get_screenshot",
+      "Bash(find:*)",
+      "Bash(php artisan test:*)",
+      "mcp__figma-desktop__get_metadata",
+      "mcp__nuxt-ui-remote__get-component",
+      "mcp__nuxt-ui-remote__get-component-metadata"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "laravel-boost"
+  ]
+}

@@ -1,0 +1,9 @@
+event_role_guid,event_role_code,event_role_name,event_role_status,event_role_created_date,event_role_updated_date
+0818c0ca-28e1-e0d1-bd94-787b718dd066,role_001,Organizer,ACT,2025-12-22,2025-12-22
+1c58bb73-3299-f1ea-11ee-cb142e8aa98f,role_002,Visitor,ACT,2025-12-22,2025-12-22
+8f505472-b395-fc12-79f4-26f9e56bb80a,role_003,Exhibitor,ACT,2025-12-22,2025-12-22
+59e67f76-e6c0-ba03-87b3-801e962b605e,role_004,Client,ACT,2025-12-22,2025-12-22
+bfa7ad55-7d21-cfe9-8e9a-1abfee04cf22,role_005,Partner,ACT,2025-12-22,2025-12-22
+bf91e03b-cfb4-328f-969d-89919b253e4f,role_006,Sponser,ACT,2025-12-22,2025-12-22
+fe39d043-7b78-b736-1980-c8f52e784e26,role_007,Speaker,ACT,2025-12-22,2025-12-22
+2a1158ec-87c4-93f7-fd85-0b5e39fbf683,role_008,Crew,ACT,2025-12-22,2025-12-22

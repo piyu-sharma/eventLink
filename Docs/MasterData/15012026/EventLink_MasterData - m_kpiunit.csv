@@ -1,0 +1,30 @@
+kpiunit_guid,kpi_unit_kpi_guid,kpi_unit_name,kpiunit_status,kpiunit_created_date,kpiunit_updated_date,,,,,,Category,Category Name (:),Number Type,KPI Unit
+4a661f35-efc3-dbe8-eb11-8f7535bfef1a,ce8da0f9-b56a-a106-839c-1c52d45c470d,Visitors,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Visitors
+b8ba2488-70bf-2dc1-eb18-eba9de731182,ce8da0f9-b56a-a106-839c-1c52d45c470d,Attendees,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Attendees
+9014863d-04d1-e427-0079-8ef576a228ef,ce8da0f9-b56a-a106-839c-1c52d45c470d,Registrations,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Registrations
+36829642-c21a-b58f-1ff3-869bf6afb46d,ce8da0f9-b56a-a106-839c-1c52d45c470d,Booths,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Booths
+169fd8f3-27f9-355c-d929-0f785fd71d67,ce8da0f9-b56a-a106-839c-1c52d45c470d,Delegates,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Delegates
+774a7b27-390c-5626-2f87-57af5a24c415,ce8da0f9-b56a-a106-839c-1c52d45c470d,Workshops,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Workshops
+e5949736-20e2-c3c6-fd17-ba4d0e7201cc,ce8da0f9-b56a-a106-839c-1c52d45c470d,Countries Represented,ACT,2025-12-22,2025-12-22,,,,,,Attendance & Reach,Attendance,Num,Countries Represented
+5b6b6638-7167-3d89-8003-117dedbdddfb,b1ccd071-8455-6e0a-233b-64879bd2409b,Meetings Scheduled,ACT,2025-12-22,2025-12-22,m_kpi,,,,,Engagement,Engagement,Num,Meetings Scheduled
+57e5d223-c54d-089d-fa59-78c24bb51d44,b1ccd071-8455-6e0a-233b-64879bd2409b,Session Registration,ACT,2025-12-22,2025-12-22,ce8da0f9-b56a-a106-839c-1c52d45c470d,Attendance,,,,Engagement,Engagement,Num,Session Registration
+d33011d1-2291-dbd0-2c55-2a38ff064fe0,b1ccd071-8455-6e0a-233b-64879bd2409b,Website Engagement,ACT,2025-12-22,2025-12-22,96316094-7890-ea48-20c6-ebe98b619333,Financial,,,,Engagement,Engagement,Num,Website Engagement
+11da3a64-f2fa-df30-8858-bb256c64eddf,b1ccd071-8455-6e0a-233b-64879bd2409b,Connections Made,ACT,2025-12-22,2025-12-22,b1ccd071-8455-6e0a-233b-64879bd2409b,Engagement,,,,Engagement,Engagement,Num,Connections Made
+802bf435-fc5e-459b-350a-fa69ad0f488d,b1ccd071-8455-6e0a-233b-64879bd2409b,Successful Matching,ACT,2025-12-22,2025-12-22,5a8ce724-c164-3bd0-0f46-829d5638a6db,Marketing,,,,Engagement,Engagement,Num,Successful Matching
+c047bd34-e7f4-d285-ba08-e20dbd69d15a,96316094-7890-ea48-20c6-ebe98b619333,Total Revenue,ACT,2025-12-22,2025-12-22,ff2bc31e-3034-4b24-8bdf-b6afcc9dd2ca,Operations,,,,Financial,Financial,฿,Total Revenue
+339c653c-a2d0-2510-ce8a-2158da46ab67,96316094-7890-ea48-20c6-ebe98b619333,Sponsorship Value,ACT,2025-12-22,2025-12-22,7cf22cc7-5b91-b3a7-cd55-7178786a2cbe,Satisfacti,,,,Financial,Financial,฿,Sponsorship Value
+6ba3b19c-02db-a9b0-7b59-a1ba80f3b670,96316094-7890-ea48-20c6-ebe98b619333,Booth Sales Value,ACT,2025-12-22,2025-12-22,6b59a285-4ee1-4a3a-a7c0-5c69ac0b8dbe,Others,,,,Financial,Financial,฿,Booth Sales Value
+ed79530a-7e7f-8eba-3302-5c04b486d3de,96316094-7890-ea48-20c6-ebe98b619333,Visitor Ticketing Value,ACT,2025-12-22,2025-12-22,,,,,,Financial,Financial,฿,Visitor Ticketing Value
+91ad97ae-9302-6531-d05f-d7897d6b71c8,96316094-7890-ea48-20c6-ebe98b619333,ROI %,ACT,2025-12-22,2025-12-22,,,,,,Financial,Financial,%,ROI %
+f41b8973-6196-3fb5-8492-a7c9c938d7dc,5a8ce724-c164-3bd0-0f46-829d5638a6db,Media Mentions,ACT,2025-12-22,2025-12-22,,,,,,Marketing & Branding,Marketing ,Num,Media Mentions
+f8ba6350-9677-1c10-9ee4-41cc192fffe2,5a8ce724-c164-3bd0-0f46-829d5638a6db,Social Media Reach,ACT,2025-12-22,2025-12-22,,,,,,Marketing & Branding,Marketing ,Num,Social Media Reach
+689e85b4-6399-530e-0a9f-0e25ab5a32aa,5a8ce724-c164-3bd0-0f46-829d5638a6db,Engagements,ACT,2025-12-22,2025-12-22,,,,,,Marketing & Branding,Marketing ,Num,Engagements
+47e65c28-124b-3b8f-3556-da81092a438e,5a8ce724-c164-3bd0-0f46-829d5638a6db,Press Coverage Value,ACT,2025-12-22,2025-12-22,,,,,,Marketing & Branding,Marketing ,฿,Press Coverage Value
+6063dc14-d078-5c3e-6b4f-d339290b340e,ff2bc31e-3034-4b24-8bdf-b6afcc9dd2ca,Tasks Completed (%),ACT,2025-12-22,2025-12-22,,,,,,Operations & Delivery,Operations,%,Tasks Completed (%)
+dfb38983-17b3-98ab-4449-3db88df1aec5,ff2bc31e-3034-4b24-8bdf-b6afcc9dd2ca,Documents Approved,ACT,2025-12-22,2025-12-22,,,,,,Operations & Delivery,Operations,Num,Documents Approved
+085e2ecc-998d-0d1b-708f-f4f01107198d,7cf22cc7-5b91-b3a7-cd55-7178786a2cbe,NPS (Net Promoter Score),ACT,2025-12-22,2025-12-22,,,,,,Satisfaction & Feedback,Satisfacti,Num,NPS (Net Promoter Score)
+36dab150-86cd-86bc-9a09-84a94195ba00,7cf22cc7-5b91-b3a7-cd55-7178786a2cbe,Satisfaction Survey,ACT,2025-12-22,2025-12-22,,,,,,Satisfaction & Feedback,Satisfacti,%,Satisfaction Survey
+ab09b204-6196-1db9-6e3b-f4f487c15a0b,7cf22cc7-5b91-b3a7-cd55-7178786a2cbe,Repeat Attendance,ACT,2025-12-22,2025-12-22,,,,,,Satisfaction & Feedback,Satisfacti,%,Repeat Attendance
+1f54e3fc-3632-c2ea-a1ec-56bb74d21c61,7cf22cc7-5b91-b3a7-cd55-7178786a2cbe,Exhibitor Retention Rate,ACT,2025-12-22,2025-12-22,,,,,,Satisfaction & Feedback,Satisfacti,%,Exhibitor Retention Rate
+,,,,,,,,,,,,,,
+,,,,,,,,,,,Others,,,Text

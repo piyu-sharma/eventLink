@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@100..900&display=swap');
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+@import '@nuxt/ui';
+
+@import 'tw-animate-css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans:
+        Rubik, 'Noto Sans Thai', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --eventlink-gradient: linear-gradient(90deg, #4b2976 18%, #b53a70 100%);
+    --text-eventlink-gradient: linear-gradient(90deg, #4b2976 18%, #b53a70 100%);
+    --color-primary: #4b2976;
+    --color-secondary: #b53a70;
+    --color-accent: #77cbdb;
+    --color-danger: #ca471e;
+    --color-danger-200: #ad1234;
+    --color-sidebar: #0d0b2b;
+    --color-sidebar-foreground: #ffffff;
+    --color-sidebar-accent: rgb(255 255 255 / 0.2);
+    --color-sidebar-accent-foreground: #ffffff;
+    --color-sidebar-border: rgb(255 255 255 / 0.1);
+    --color-sidebar-ring: rgb(255 255 255 / 0.2);
+
+    /* Stage Colors (Event lifecycle) */
+    --color-stage-pre: #4b2976;
+    --color-stage-mid: #6d2976;
+    --color-stage-post: #903481;
+
+    /* Status Colors (Task statuses) */
+    --color-status-revise: #F2B13A;
+    --color-status-doing: #3082B5;
+    --color-status-waiting: #9ca3af;
+    --color-status-done: #36c1aa;
+    --color-status-approved: #36c1aa;
+    --color-status-cancelled: #ca471e;
+
+    /* UI Colors */
+    --color-muted: #b9b8c6;
+    --color-disabled: #b7b7b7;
+    --color-text-secondary: #777777;
+}
+
+:root {
+    --ui-text: #000000;
+    --border-input: #000000;
+}
+
+.dark {
+    --ui-text: #ffffff;
+}
+
+@utility bg-eventlink {
+    background-image: var(--eventlink-gradient);
+}
+
+@utility text-eventlin-gradient {
+    background: var(--text-eventlinik-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+@utility scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* Stage utilities */
+@utility bg-stage-pre {
+    background-color: var(--color-stage-pre);
+}
+
+@utility bg-stage-mid {
+    background-color: var(--color-stage-mid);
+}
+
+@utility bg-stage-post {
+    background-color: var(--color-stage-post);
+}
+
+/* Status utilities */
+@utility bg-status-revise {
+    background-color: var(--color-status-revise);
+}
+
+@utility bg-status-doing {
+    background-color: var(--color-status-doing);
+}
+
+@utility bg-status-waiting {
+    background-color: var(--color-status-waiting);
+}
+
+@utility bg-status-done {
+    background-color: var(--color-status-done);
+}
+
+@utility text-status-done {
+    color: var(--color-status-done);
+}
+
+@utility border-status-done {
+    border-color: var(--color-status-done);
+}
+
+@utility text-status-approved {
+    color: var(--color-status-approved);
+}
+
+@utility border-status-approved {
+    border-color: var(--color-status-approved);
+}
+
+@utility text-status-cancelled {
+    color: var(--color-status-cancelled);
+}
+
+@utility border-status-cancelled {
+    border-color: var(--color-status-cancelled);
+}
+
+/* UI utilities */
+@utility bg-muted {
+    background-color: var(--color-muted);
+}
+
+@utility text-muted {
+    color: var(--color-muted);
+}
+
+@utility text-disabled {
+    color: var(--color-disabled);
+}
+
+@utility shadow-1 {
+    box-shadow: 0 5px 15px 0 rgba(0, 0, 0, 0.30);
+}
+
+@utility bg-disabled {
+    background-color: var(--color-disabled);
+}
+
+@utility text-text-secondary {
+    color: var(--color-text-secondary);
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+/* Full width layout fix */
+.flex.h-full.flex-col {
+    width: 100% !important;
+}

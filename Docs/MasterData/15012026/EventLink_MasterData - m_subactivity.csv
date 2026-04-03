@@ -1,0 +1,29 @@
+subact_guid,subact_act_guid,subact_name,subact_seq,subact_status,subact_created_date,subact_updated_date,,act_guid,act_name
+43df8fcf-666b-99de-b0e9-1c8192bcb45f,5c758128-8522-cc21-0e58-295c2a20e02d,Mingle / open networking,1,ACT,2025-12-22,2025-12-22,,5c758128-8522-cc21-0e58-295c2a20e02d,🤝 Networking
+104f381e-c858-a3db-12aa-0e7ae619988c,5c758128-8522-cc21-0e58-295c2a20e02d,Speed networking,2,ACT,2025-12-22,2025-12-22,,de385aec-295e-22ba-57d1-710ac146ab54,🎓 Education
+4e187b4e-5872-fee8-631e-2fec0ed8e81b,5c758128-8522-cc21-0e58-295c2a20e02d,Table rotations,3,ACT,2025-12-22,2025-12-22,,6ca3945f-a565-0d33-d246-2ac00d69b277,🏬 Expos / Trade Shows
+14f714ea-edd3-821a-82ae-827dd0a9c936,5c758128-8522-cc21-0e58-295c2a20e02d,Icebreaker games,4,ACT,2025-12-22,2025-12-22,,6d3d4fed-b389-96c8-da2b-951f6f1f2489,🏆 Competitions
+1e965bee-f604-2733-922e-2859ed2b8048,5c758128-8522-cc21-0e58-295c2a20e02d,Cocktail reception,5,ACT,2025-12-22,2025-12-22,,df261237-3f58-b767-a8b3-2d370de54adb,🥂 Social / Lifestyle
+3a20d59b-8c58-6042-a79c-8b72bb1695ac,de385aec-295e-22ba-57d1-710ac146ab54,Keynote / panel / fireside,1,ACT,2025-12-22,2025-12-22,,e1e5e50e-1ca4-bd7f-87e3-84bf327d3d22,🌐 Hybrid / Digital
+07714152-8cb4-3a69-d75a-8cf4a963b3d4,de385aec-295e-22ba-57d1-710ac146ab54,Workshop / masterclass,2,ACT,2025-12-22,2025-12-22,,,
+763f4395-9aa2-dc29-b5de-74525f548d51,de385aec-295e-22ba-57d1-710ac146ab54,Roundtable / discussion,3,ACT,2025-12-22,2025-12-22,,,
+ba4a213b-8944-c423-a433-e63c6078d15b,de385aec-295e-22ba-57d1-710ac146ab54,Poster sessions,4,ACT,2025-12-22,2025-12-22,,,
+2db832d5-5269-b6b3-7326-1ac1644f6122,de385aec-295e-22ba-57d1-710ac146ab54,Trivia / quiz,5,ACT,2025-12-22,2025-12-22,,,
+60e2025d-2a64-cb46-f981-390ccc892006,6ca3945f-a565-0d33-d246-2ac00d69b277,Booths / expo floor,1,ACT,2025-12-22,2025-12-22,,,
+b0cc35ba-9801-f811-39a3-fcfce38df176,6ca3945f-a565-0d33-d246-2ac00d69b277,Demo stations,2,ACT,2025-12-22,2025-12-22,,,
+adebbc30-73da-b225-4694-115ad379a0b0,6ca3945f-a565-0d33-d246-2ac00d69b277,Business matching,3,ACT,2025-12-22,2025-12-22,,,
+51b3e335-853b-4301-b025-3f1a7dd27572,6ca3945f-a565-0d33-d246-2ac00d69b277,Pop-up activations,4,ACT,2025-12-22,2025-12-22,,,
+151e42a2-1c3d-c9eb-558c-48f0a31b5497,6ca3945f-a565-0d33-d246-2ac00d69b277,Networking lounges,5,ACT,2025-12-22,2025-12-22,,,
+f318abcd-95ac-20ca-ddfa-01020243418f,6d3d4fed-b389-96c8-da2b-951f6f1f2489,Pitch contests,1,ACT,2025-12-22,2025-12-22,,,
+f1cd8512-7d8a-184e-13ab-86ae60897548,6d3d4fed-b389-96c8-da2b-951f6f1f2489,Hackathon,2,ACT,2025-12-22,2025-12-22,,,
+134f4093-ecd7-7000-1795-3ac6a2f4a4f6,6d3d4fed-b389-96c8-da2b-951f6f1f2489,Game challenges,3,ACT,2025-12-22,2025-12-22,,,
+538fda80-7734-3a9c-06d7-9b156468678b,6d3d4fed-b389-96c8-da2b-951f6f1f2489,Debates,4,ACT,2025-12-22,2025-12-22,,,
+54f98724-40f1-d860-af6f-0945b9835f9d,df261237-3f58-b767-a8b3-2d370de54adb,Dinner / banquet / party,1,ACT,2025-12-22,2025-12-22,,,
+70b6009d-ae79-9599-5bc6-5f2407e42960,df261237-3f58-b767-a8b3-2d370de54adb,Award ceremony,2,ACT,2025-12-22,2025-12-22,,,
+59f61f06-1f39-3636-5c8e-e1311f095569,df261237-3f58-b767-a8b3-2d370de54adb,Cultural show,3,ACT,2025-12-22,2025-12-22,,,
+5e9ba718-b022-1dca-aa93-92c80357897c,df261237-3f58-b767-a8b3-2d370de54adb,Live band / DJ / show,4,ACT,2025-12-22,2025-12-22,,,
+71c378ed-810d-5822-e6bb-82eb0f185cbd,df261237-3f58-b767-a8b3-2d370de54adb,Talent showcase,5,ACT,2025-12-22,2025-12-22,,,
+a8168fad-24f4-f812-d99e-686d5c399cc0,e1e5e50e-1ca4-bd7f-87e3-84bf327d3d22,Live-stream panels,1,ACT,2025-12-22,2025-12-22,,,
+20bc79e6-033d-2a3d-de47-c5d99ef75934,e1e5e50e-1ca4-bd7f-87e3-84bf327d3d22,Virtual breakout rooms,2,ACT,2025-12-22,2025-12-22,,,
+aa8a3929-9072-fed4-e903-f36fe00ea48f,e1e5e50e-1ca4-bd7f-87e3-84bf327d3d22,Polling / Q&A apps,3,ACT,2025-12-22,2025-12-22,,,
+e1d4b2d1-8353-81e8-f3e7-6617c14a3d7c,e1e5e50e-1ca4-bd7f-87e3-84bf327d3d22,Hybrid networking,4,ACT,2025-12-22,2025-12-22,,,

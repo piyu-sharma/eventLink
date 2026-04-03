@@ -1,0 +1,4 @@
+stage_guid,stage_name,stage_seq,stage_color,stage_style,stage_status,stage_created_date,stage_updated_date
+2c4d7010-4c43-ba20-e35b-7ea3e62866b8,Pre-Event,1,#4B2976,,ACT,2025-12-22,2025-12-22
+18976067-73f1-f960-d685-34190dac81b6,Mid-Event,2,#6D2976,,ACT,2025-12-22,2025-12-22
+021007d4-c20e-3be9-8751-c20228c4f273,Post-Event,3,#903481,,ACT,2025-12-22,2025-12-22

@@ -1,0 +1,10 @@
+channel_guid,channel_code,channel_name,channel_logo,channel_api_key01,channel_api_key02,channel_status,channel_created_date,channel_updated_date
+d12f729a-9235-3d1b-8bf5-f70e5d2886c5,C001,Google,Google.png,,,ACT,2025-12-22,2025-12-22
+ed557715-21ff-7ef9-8829-4f3568c17163,C002,Microsoft,Microsoft.png,,,ACT,2025-12-22,2025-12-22
+56cda637-2f19-bf20-886e-99f6e768bebd,C003,Apple,Apple.png,,,ACT,2025-12-22,2025-12-22
+60ed7116-9c9d-279e-2e4a-acbf483b38f8,C004,Facebook,Facebook.png,,,ACT,2025-12-22,2025-12-22
+7c2268b1-a9fb-3b1c-9240-8be4bcabdcc3,C005,WhatsApp,WhatsApp.png,,,ACT,2025-12-22,2025-12-22
+2c4facaa-ad6c-97e9-b7f1-73284796f989,C006,LINE,LINE.png,,,ACT,2025-12-22,2025-12-22
+f755e086-9d6e-7956-8e6b-bd17cda1e099,C007,Instagram,Instagram.png,,,ACT,2025-12-22,2025-12-22
+bed2d30f-5ea6-c72a-17ae-e014cdb45ef9,C008,LinkedIn,LinkedIn.png,,,ACT,2025-12-22,2025-12-22
+de5e4316-92c1-1236-c2ea-9833b326360c,C009,X (Twitter),X.Twitter.png,,,ACT,2025-12-22,2025-12-22
